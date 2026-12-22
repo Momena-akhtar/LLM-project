@@ -36,13 +36,14 @@ files to `MyDrive/urdu-llm-cpt/input/`:
 tokenizer.json
 urdu_train.bin
 urdu_val.bin
-english_replay.txt
 ```
 
 Use the Assignment 1 `data/tokenized/train.bin` and `val.bin` for the Urdu
-files. Prepare `english_replay.txt` as UTF-8, one document per line. The
-default CPT mix is 75% Urdu and 25% English. Colab saves checkpoints to Drive
-and resumes from the latest checkpoint after a disconnect.
+files. The notebook downloads the WikiText-103 raw training split and creates
+`english_replay.txt` in Drive. WikiText is derived from Wikipedia under
+CC BY-SA 3.0/GFDL; include attribution in the report. The default CPT mix is
+75% Urdu and 25% English. Colab saves checkpoints to Drive and resumes from
+the latest checkpoint after a disconnect.
 
 For local training, export the tokenizer and convert Qwen:
 
