@@ -1,1 +1,1 @@
-"""Continual pre-training utilities."""
+"""Continual pre-training package. Author: Momena Akhtar."""

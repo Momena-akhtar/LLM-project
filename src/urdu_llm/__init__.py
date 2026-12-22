@@ -1,1 +1,1 @@
-"""Tools for adapting a compact model to bilingual Urdu-English use."""
+"""Bilingual Urdu-English language model project. Author: Momena Akhtar."""

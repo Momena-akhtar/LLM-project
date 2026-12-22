@@ -1,87 +1,90 @@
 # Bilingual Urdu–English Compact Language Model
 
-Semester project to adapt `Qwen/Qwen2.5-0.5B` into a bilingual Urdu–English
-instruction-following assistant through continual pre-training (CPT) and
-supervised fine-tuning (SFT).
+Author: Momena Akhtar
 
-## Project layout
+Adapt Qwen2.5-0.5B for Urdu–English instruction following through continual
+pre-training (CPT), supervised fine-tuning (SFT), evaluation, and a chat demo.
+
+## Setup
+
+Use Python 3.11+ and `uv`:
+
+```bash
+uv sync --extra training --extra dev --no-install-package torch
+```
+
+Install the PyTorch build for your hardware into `.venv` using the
+[official selector](https://pytorch.org/get-started/locally/) before training.
+
+## Tokenizer
+
+The custom 50,000-token BPE tokenizer and Urdu corpus are in
+`../Assignment01/bpe-urdu-tokenizer`. CPT and SFT use that tokenizer with
+Qwen's pretrained transformer layers. The conversion script initializes each
+new embedding from Qwen subword embeddings, uses byte embeddings for incomplete
+UTF-8 tokens, and maps the custom end-of-document token to Qwen's EOS embedding.
+Keep the converted model and tokenizer together.
+
+## CPT
+
+The [Colab notebook](notebooks/cpt_colab.ipynb) mounts private Drive data,
+checks the GPU, runs a smoke test, and trains with outputs saved to Drive. Push
+the repository to GitHub before opening the notebook in Colab. Upload these
+files to `MyDrive/urdu-llm-cpt/input/`:
 
 ```text
-configs/                 Experiment configurations
-data/
-  raw/                   Locally collected source data (not committed)
-  processed/             Cleaned and mixed text (not committed)
-  tokenized/             Encoded datasets (not committed)
-outputs/
-  checkpoints/           Model adapters/checkpoints (not committed)
-  logs/                  Training logs (not committed)
-  evaluations/           Generated evaluation outputs (not committed)
-src/urdu_llm/
-  data/                  Dataset preparation
-  cpt/                   Continual pre-training
-  sft/                   Supervised fine-tuning
-  evaluation/            Perplexity and bilingual task evaluation
-  demo/                  Chat demo
-tests/                   Focused tests for project code
+tokenizer.json
+urdu_train.bin
+urdu_val.bin
+english_replay.txt
 ```
 
-Large datasets, checkpoints, and generated outputs are intentionally excluded
-from Git. Document their sources, licences, preparation steps, and checksums
-where appropriate; do not commit credentials or private data.
+Use the Assignment 1 `data/tokenized/train.bin` and `val.bin` for the Urdu
+files. Prepare `english_replay.txt` as UTF-8, one document per line. The
+default CPT mix is 75% Urdu and 25% English. Colab saves checkpoints to Drive
+and resumes from the latest checkpoint after a disconnect.
 
-## Development setup
-
-Python 3.11 or newer is required. With [uv](https://docs.astral.sh/uv/):
+For local training, export the tokenizer and convert Qwen:
 
 ```bash
-uv sync --extra training --extra dev
+uv run python -m urdu_llm.data.tokenizer \
+  --source ../Assignment01/bpe-urdu-tokenizer/data/tokenizer/tokenizer.json \
+  --output-dir outputs/urdu-bpe-tokenizer
+uv run python -m urdu_llm.cpt.initialize_model \
+  --source-tokenizer ../Assignment01/bpe-urdu-tokenizer/data/tokenizer/tokenizer.json
 ```
 
-Install the `demo` extra when setting up the Gradio interface:
+Encode English replay text:
 
 ```bash
-uv sync --extra training --extra dev --extra demo
+uv run python -m urdu_llm.data.encode_text \
+  --source data/raw/english_replay.txt \
+  --tokenizer outputs/urdu-bpe-tokenizer \
+  --output data/tokenized/english_replay.bin
 ```
 
-PyTorch installation can be hardware-specific. If the default package does
-not match the available CUDA/ROCm environment, install the matching PyTorch
-build using the official PyTorch instructions before training.
+Run CPT:
 
-## Tokenizer and model compatibility
+```bash
+uv run python -m urdu_llm.cpt.train \
+  --model outputs/qwen2.5-0.5b-urdu-bpe \
+  --urdu-train ../Assignment01/bpe-urdu-tokenizer/data/tokenized/train.bin \
+  --english-train data/tokenized/english_replay.bin \
+  --urdu-validation ../Assignment01/bpe-urdu-tokenizer/data/tokenized/val.bin \
+  --output-dir outputs/cpt-qwen-urdu-bpe \
+  --bf16
+```
 
-The Assignment 1 repository is kept separately at
-`../Assignment01/bpe-urdu-tokenizer`. Its Urdu normalizer and corpus-preparation
-work can inform this project's data pipeline. The custom 50,000-token BPE
-vocabulary is **not a drop-in replacement** for Qwen2.5's tokenizer: Qwen's
-pretrained input and output embedding rows correspond to its own token IDs.
-The main CPT/SFT experiments therefore retain the Qwen tokenizer. Treat using
-the custom vocabulary inside the model as a separate experiment that must
-explicitly handle vocabulary and embedding initialization, and record the
-resulting setup.
+The trainer records before/after validation metrics and checkpoints. Its LoRA
+adapter includes the trained custom embeddings and output head; retain the
+converted base model with it. For cross-tokenizer comparisons, use bits per
+byte rather than raw token perplexity.
 
-## Planned workflow
+## Remaining work
 
-1. Reuse and review Assignment 1 corpus cleaning/normalization; create
-   document-level train/validation/test splits and a documented English replay
-   mix.
-2. Run CPT on the Qwen2.5-0.5B base checkpoint and save configuration, logs,
-   validation loss, and adapter/checkpoint details.
-3. Run bilingual SFT on the CPT checkpoint and a direct-SFT control from the
-   original base checkpoint.
-4. Evaluate base, instruction-tuned, direct-SFT, and CPT+SFT models on held-out
-   Urdu perplexity and a fixed bilingual prompt set; record settings and
-   failure cases.
-5. Build the bilingual chat demo and write the report together.
+Person 1 handles data preparation and CPT. Person 2 handles bilingual SFT,
+direct-SFT comparison, evaluation, and the demo. Both contribute to the report.
 
-Use fixed dataset splits and seeds for controlled comparisons. For the Urdu
-ratio experiment, vary the Urdu/English token mix while keeping the model,
-training budget, and evaluation sets fixed.
-
-## Collaboration handoff
-
-- **Person 1 (Momena):** data preparation, tokenizer integration decision,
-  English replay mix, CPT runs, and checkpoint handoff.
-- **Person 2:** bilingual SFT data and runs, direct-SFT control, evaluation,
-  and demo.
-- **Together:** agree on data formats and model-loading details before the
-  handoff; review results and complete the report.
+Keep datasets, checkpoints, and credentials out of GitHub. The Assignment 1
+data card notes that some collected text is copyrighted and restricted to
+coursework; check source terms before uploading or training on it.

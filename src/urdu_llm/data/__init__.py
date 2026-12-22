@@ -1,1 +1,1 @@
-"""Dataset cleaning, mixing, and preparation."""
+"""Data preparation package. Author: Momena Akhtar."""

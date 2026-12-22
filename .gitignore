@@ -15,6 +15,10 @@ data/processed/*
 !data/processed/.gitkeep
 data/tokenized/*
 !data/tokenized/.gitkeep
+outputs/*
+!outputs/checkpoints/
+!outputs/logs/
+!outputs/evaluations/
 outputs/checkpoints/*
 !outputs/checkpoints/.gitkeep
 outputs/logs/*

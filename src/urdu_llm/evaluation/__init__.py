@@ -1,1 +1,1 @@
-"""Evaluation utilities for language modeling and instruction following."""
+"""Model evaluation package. Author: Momena Akhtar."""

@@ -1,1 +1,1 @@
-"""Bilingual chat demo."""
+"""Chat demo package. Author: Momena Akhtar."""
