@@ -1,0 +1,3 @@
+[submodule "bpe-urdu-tokenizer"]
+	path = bpe-urdu-tokenizer
+	url = https://github.com/Momena-akhtar/bpe-urdu-tokenizer.git

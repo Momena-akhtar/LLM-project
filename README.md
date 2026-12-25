@@ -5,6 +5,10 @@ pre-training (CPT), supervised fine-tuning (SFT), evaluation, and a chat demo.
 
 ## Setup
 
+For instruction tuning, controlled comparisons, evaluation and the Gradio demo,
+follow the [experiment guide](EXPERIMENTS.md). The [four-page interim report](reports/technical-report.pdf)
+documents the inherited checkpoint, its loss curve and the remaining measurements.
+
 Use Python 3.11+ and `uv`:
 
 ```bash

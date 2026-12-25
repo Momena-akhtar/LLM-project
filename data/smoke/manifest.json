@@ -1,0 +1,20 @@
+{
+  "source": "Original project trial examples",
+  "revision": "1",
+  "splits": {
+    "train": {
+      "languages": {
+        "eng": 16,
+        "urd": 16
+      },
+      "sha256": "d53c17f96d4093663d42775cdf426824f237e0b8e8952d50e7ba9fe17b3c3107"
+    },
+    "validation": {
+      "languages": {
+        "eng": 4,
+        "urd": 4
+      },
+      "sha256": "eb4b658c04531cda4cc3b3520f3ea284ce63615db96269896081eebf4bebbcdc"
+    }
+  }
+}

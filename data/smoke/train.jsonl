@@ -1,0 +1,32 @@
+{"language":"eng","messages":[{"role":"user","content":"How many minutes are there in two and a half hours?"},{"role":"assistant","content":"Two and a half hours is 150 minutes."}]}
+{"language":"urd","messages":[{"role":"user","content":"ڈھائی گھنٹے میں کتنے منٹ ہوتے ہیں؟"},{"role":"assistant","content":"ڈھائی گھنٹے میں ۱۵۰ منٹ ہوتے ہیں۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Rewrite politely: Give me the notebook."},{"role":"assistant","content":"Could you please give me the notebook?"}]}
+{"language":"urd","messages":[{"role":"user","content":"یہ بات شائستگی سے کہیں: مجھے کاپی دو۔"},{"role":"assistant","content":"کیا آپ براہ کرم مجھے کاپی دے سکتے ہیں؟"}]}
+{"language":"eng","messages":[{"role":"user","content":"What is the plural of child?"},{"role":"assistant","content":"Children."}]}
+{"language":"urd","messages":[{"role":"user","content":"لفظ بچہ کی جمع کیا ہے؟"},{"role":"assistant","content":"بچے۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Translate into Urdu: The key is under the chair."},{"role":"assistant","content":"چابی کرسی کے نیچے ہے۔"}]}
+{"language":"urd","messages":[{"role":"user","content":"انگریزی میں ترجمہ کریں: چابی کرسی کے نیچے ہے۔"},{"role":"assistant","content":"The key is under the chair."}]}
+{"language":"eng","messages":[{"role":"user","content":"List the even numbers between 3 and 11."},{"role":"assistant","content":"4, 6, 8, 10."}]}
+{"language":"urd","messages":[{"role":"user","content":"۳ اور ۱۱ کے درمیان جفت اعداد لکھیں۔"},{"role":"assistant","content":"۴، ۶، ۸، ۱۰۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"A shop opens at nine and closes at five in the afternoon. Summarize its hours in one line."},{"role":"assistant","content":"The shop is open from 9 a.m. to 5 p.m."}]}
+{"language":"urd","messages":[{"role":"user","content":"دکان صبح نو بجے کھلتی ہے اور شام پانچ بجے بند ہوتی ہے۔ ایک سطر میں اوقات بتائیں۔"},{"role":"assistant","content":"دکان صبح نو سے شام پانچ بجے تک کھلی رہتی ہے۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Give one reason to label a food container with the date."},{"role":"assistant","content":"It helps you remember when the food was stored."}]}
+{"language":"urd","messages":[{"role":"user","content":"کھانے کے ڈبے پر تاریخ لکھنے کی ایک وجہ بتائیں۔"},{"role":"assistant","content":"اس سے یاد رہتا ہے کہ کھانا کب رکھا گیا تھا۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Arrange these words alphabetically: pear, apple, banana."},{"role":"assistant","content":"apple, banana, pear."}]}
+{"language":"urd","messages":[{"role":"user","content":"ان الفاظ کو حروف تہجی کی ترتیب میں لکھیں: پانی، آم، بادل۔"},{"role":"assistant","content":"آم، بادل، پانی۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Write a reminder to bring a ruler tomorrow."},{"role":"assistant","content":"Remember to bring your ruler tomorrow."}]}
+{"language":"urd","messages":[{"role":"user","content":"کل پیمانہ لانے کی یاد دہانی لکھیں۔"},{"role":"assistant","content":"کل اپنا پیمانہ لانا یاد رکھیں۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Make this sentence past tense: We open the box."},{"role":"assistant","content":"We opened the box."}]}
+{"language":"urd","messages":[{"role":"user","content":"اس جملے کو ماضی میں لکھیں: ہم ڈبہ کھولتے ہیں۔"},{"role":"assistant","content":"ہم نے ڈبہ کھولا۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"What is the main idea? Sara carried her own mug so she could avoid disposable cups."},{"role":"assistant","content":"Sara used her own mug to reduce waste."}]}
+{"language":"urd","messages":[{"role":"user","content":"مرکزی خیال بتائیں: سارہ اپنا مگ ساتھ لائی تاکہ اسے ایک بار استعمال ہونے والا کپ نہ لینا پڑے۔"},{"role":"assistant","content":"سارہ نے کچرا کم کرنے کے لیے اپنا مگ استعمال کیا۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Translate into English: کھڑکی آہستہ سے بند کریں۔"},{"role":"assistant","content":"Close the window gently."}]}
+{"language":"urd","messages":[{"role":"user","content":"اردو میں ترجمہ کریں: Close the window gently."},{"role":"assistant","content":"کھڑکی آہستہ سے بند کریں۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Split 24 oranges equally among six friends. How many does each get?"},{"role":"assistant","content":"Each friend gets four oranges."}]}
+{"language":"urd","messages":[{"role":"user","content":"چوبیس مالٹے چھ دوستوں میں برابر تقسیم کریں۔ ہر دوست کو کتنے ملیں گے؟"},{"role":"assistant","content":"ہر دوست کو چار مالٹے ملیں گے۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Give one difference between a circle and a triangle."},{"role":"assistant","content":"A triangle has three corners. A circle has none."}]}
+{"language":"urd","messages":[{"role":"user","content":"دائرے اور مثلث میں ایک فرق بتائیں۔"},{"role":"assistant","content":"مثلث کے تین کونے ہوتے ہیں جبکہ دائرے کا کوئی کونہ نہیں ہوتا۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Choose the correct verb: The birds sings or sing?"},{"role":"assistant","content":"The birds sing."}]}
+{"language":"urd","messages":[{"role":"user","content":"درست لفظ منتخب کریں: پرندے اڑتا ہے یا اڑتے ہیں؟"},{"role":"assistant","content":"پرندے اڑتے ہیں۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Write one question you could ask at a lost property desk."},{"role":"assistant","content":"Has anyone handed in a grey backpack?"}]}
+{"language":"urd","messages":[{"role":"user","content":"گم شدہ سامان کے کاؤنٹر پر پوچھنے کے لیے ایک سوال لکھیں۔"},{"role":"assistant","content":"کیا کسی نے سرمئی رنگ کا بستہ جمع کرایا ہے؟"}]}

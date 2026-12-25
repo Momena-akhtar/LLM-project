@@ -1,0 +1,54 @@
+{"id":"qa-1","task":"qa","language":"en","prompt":"Why does a wet towel dry faster in moving air?"}
+{"id":"qa-2","task":"qa","language":"ur","prompt":"چلتی ہوا میں گیلا تولیہ جلدی کیوں سوکھتا ہے؟"}
+{"id":"qa-3","task":"qa","language":"en","prompt":"A box has 12 pencils. A quarter are blue. How many are blue?"}
+{"id":"qa-4","task":"qa","language":"ur","prompt":"ایک ڈبے میں بارہ پنسلیں ہیں۔ ایک چوتھائی نیلی ہیں۔ نیلی پنسلیں کتنی ہیں؟"}
+{"id":"qa-5","task":"qa","language":"en","prompt":"What does a library catalogue help a reader do?"}
+{"id":"qa-6","task":"qa","language":"ur","prompt":"لائبریری کی فہرست سے قاری کو کیا مدد ملتی ہے؟"}
+{"id":"qa-7","task":"qa","language":"en","prompt":"How do roots help a plant survive?"}
+{"id":"qa-8","task":"qa","language":"ur","prompt":"جڑیں پودے کو زندہ رہنے میں کیسے مدد دیتی ہیں؟"}
+{"id":"qa-9","task":"qa","language":"en","prompt":"What is the difference between a map and a timetable?"}
+{"id":"qa-10","task":"qa","language":"ur","prompt":"نقشے اور نظام الاوقات میں کیا فرق ہے؟"}
+{"id":"qa-11","task":"qa","language":"en","prompt":"Give two ways to reuse an empty glass jar."}
+{"id":"qa-12","task":"qa","language":"ur","prompt":"خالی شیشے کی برنی دوبارہ استعمال کرنے کے دو طریقے بتائیں۔"}
+{"id":"qa-13","task":"qa","language":"en","prompt":"Why can a shadow change length during the day?"}
+{"id":"qa-14","task":"qa","language":"ur","prompt":"دن کے دوران سائے کی لمبائی کیوں بدلتی ہے؟"}
+{"id":"qa-15","task":"qa","language":"en","prompt":"A train leaves at 10:20 and arrives at 11:05. How long is the journey?"}
+{"id":"qa-16","task":"qa","language":"ur","prompt":"ریل دس بج کر بیس منٹ پر چلتی ہے اور گیارہ بج کر پانچ منٹ پر پہنچتی ہے۔ سفر کتنی دیر کا ہے؟"}
+{"id":"qa-17","task":"qa","language":"en","prompt":"Explain the difference between a fact and an opinion using one example."}
+{"id":"qa-18","task":"qa","language":"ur","prompt":"ایک مثال سے حقیقت اور رائے میں فرق واضح کریں۔"}
+{"id":"summary-19","task":"summary","language":"en","prompt":"Summarize in one sentence. The town library will close on Friday for repairs. Borrowers can return books on Monday without a fine."}
+{"id":"summary-20","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ قصبے کی لائبریری مرمت کے لیے جمعے کو بند ہوگی۔ قارئین پیر کو جرمانے کے بغیر کتابیں واپس کرسکتے ہیں۔"}
+{"id":"summary-21","task":"summary","language":"en","prompt":"Summarize in one sentence. Heavy rain flooded the sports field. The school moved the match to Tuesday and kept the same teams."}
+{"id":"summary-22","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ بارش سے میدان میں پانی بھر گیا۔ اسکول نے میچ منگل کو رکھنے کا فیصلہ کیا اور ٹیمیں وہی رہیں۔"}
+{"id":"summary-23","task":"summary","language":"en","prompt":"Summarize in one sentence. Farmers shared a water pump during the dry month. Each family used it for two hours a day."}
+{"id":"summary-24","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ خشک مہینے میں کسانوں نے پانی کا پمپ مل کر استعمال کیا۔ ہر خاندان نے روزانہ دو گھنٹے پانی لیا۔"}
+{"id":"summary-25","task":"summary","language":"en","prompt":"Summarize in one sentence. The bakery tried paper bags for a week. Customers liked them but asked for stronger handles."}
+{"id":"summary-26","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ بیکری نے ایک ہفتے تک کاغذی تھیلے آزمائے۔ گاہکوں نے انہیں پسند کیا مگر مضبوط دستوں کی درخواست کی۔"}
+{"id":"summary-27","task":"summary","language":"en","prompt":"Summarize in one sentence. The museum extended weekend hours. Student entry is free if a school card is shown."}
+{"id":"summary-28","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ عجائب گھر نے ہفتے کے آخر میں اوقات بڑھا دیے۔ اسکول کارڈ دکھانے پر طلبہ کا داخلہ مفت ہے۔"}
+{"id":"summary-29","task":"summary","language":"en","prompt":"Summarize in one sentence. Amina counted fewer birds near the road than in the park. She plans to repeat the count in winter."}
+{"id":"summary-30","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ آمنہ کو سڑک کے پاس پارک سے کم پرندے نظر آئے۔ وہ سردیوں میں دوبارہ گنتی کرے گی۔"}
+{"id":"summary-31","task":"summary","language":"en","prompt":"Summarize in one sentence. The bus route now stops at the market. The extra stop adds five minutes to the journey."}
+{"id":"summary-32","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ بس اب بازار میں بھی رکتی ہے۔ نئے پڑاؤ سے سفر پانچ منٹ بڑھ گیا ہے۔"}
+{"id":"summary-33","task":"summary","language":"en","prompt":"Summarize in one sentence. Volunteers planted twenty trees. They agreed to water the saplings in pairs throughout June."}
+{"id":"summary-34","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ رضاکاروں نے بیس درخت لگائے۔ انہوں نے جون بھر جوڑیوں میں پودوں کو پانی دینے کا فیصلہ کیا۔"}
+{"id":"summary-35","task":"summary","language":"en","prompt":"Summarize in one sentence. The club postponed its picnic because the bridge was closed. Members will choose another site tomorrow."}
+{"id":"summary-36","task":"summary","language":"ur","prompt":"ایک جملے میں خلاصہ لکھیں۔ پل بند ہونے کی وجہ سے کلب نے سیر ملتوی کر دی۔ ارکان کل نئی جگہ چنیں گے۔"}
+{"id":"translation-37","task":"translation","language":"en","prompt":"Translate into Urdu. Please leave the parcel beside the blue door."}
+{"id":"translation-38","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ براہ کرم رسید اپنی جیب میں رکھیں۔"}
+{"id":"translation-39","task":"translation","language":"en","prompt":"Translate into Urdu. Our garden smells of mint after the rain."}
+{"id":"translation-40","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ صبح کے وقت صحن میں چڑیوں کی آواز آتی ہے۔"}
+{"id":"translation-41","task":"translation","language":"en","prompt":"Translate into Urdu. The last bus leaves before sunset."}
+{"id":"translation-42","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ پہلی گاڑی طلوع آفتاب کے بعد روانہ ہوگی۔"}
+{"id":"translation-43","task":"translation","language":"en","prompt":"Translate into Urdu. My sister repaired the broken clock herself."}
+{"id":"translation-44","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ میرے بھائی نے پرانا ریڈیو خود ٹھیک کیا۔"}
+{"id":"translation-45","task":"translation","language":"en","prompt":"Translate into Urdu. Could you tell me where the ticket window is?"}
+{"id":"translation-46","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ کیا آپ بتا سکتے ہیں کہ انتظار گاہ کہاں ہے؟"}
+{"id":"translation-47","task":"translation","language":"en","prompt":"Translate into Urdu. The price includes two cups of tea."}
+{"id":"translation-48","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ کرائے میں دو کمروں کا استعمال شامل ہے۔"}
+{"id":"translation-49","task":"translation","language":"en","prompt":"Translate into Urdu. I forgot my umbrella at the station yesterday."}
+{"id":"translation-50","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ میں کل اپنا بستہ اسکول میں بھول گیا تھا۔"}
+{"id":"translation-51","task":"translation","language":"en","prompt":"Translate into Urdu. Even a short walk can change your mood."}
+{"id":"translation-52","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ چھوٹی سی خوش خبری بھی دن بدل سکتی ہے۔"}
+{"id":"translation-53","task":"translation","language":"en","prompt":"Translate into Urdu. We will send the invitation once the date is confirmed."}
+{"id":"translation-54","task":"translation","language":"ur","prompt":"انگریزی میں ترجمہ کریں۔ وقت طے ہوتے ہی ہم آپ کو اطلاع دیں گے۔"}

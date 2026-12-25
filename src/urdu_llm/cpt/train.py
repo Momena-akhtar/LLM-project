@@ -67,7 +67,8 @@ class TokenWindowDataset(Dataset):
         start = rng.randrange(0, len(stream) - self.block_size)
         window = np.asarray(stream[start : start + self.block_size + 1], dtype=np.int64)
         values = torch.from_numpy(window)
-        return {"input_ids": values[:-1], "labels": values[1:]}
+        # Qwen shifts causal labels internally.
+        return {"input_ids": values[:-1], "labels": values[:-1]}
 
 
 def _perplexity(loss: float) -> float | None:
@@ -140,6 +141,8 @@ def run_cpt(
         seed=seed + 1,
     )
 
+    from transformers import set_seed
+    set_seed(seed)
     model_dtype = torch.bfloat16 if bf16 else torch.float16 if fp16 else torch.float32
     model = AutoModelForCausalLM.from_pretrained(model_path, torch_dtype=model_dtype)
     model.config.use_cache = False
@@ -203,6 +206,10 @@ def run_cpt(
     output_dir.mkdir(parents=True, exist_ok=True)
     metrics_path = output_dir / "cpt_metrics.json"
     last_checkpoint = get_last_checkpoint(str(output_dir))
+    objective = output_dir / "objective.txt"
+    if (last_checkpoint or metrics_path.exists()) and not objective.exists():
+        raise ValueError("Legacy CPT objective detected. Choose a fresh output directory.")
+    objective.write_text("next-token; Qwen shifts labels internally\n", encoding="utf-8")
     if last_checkpoint is None:
         initial_metrics = trainer.evaluate()
         _save_metrics(metrics_path, "before_cpt", initial_metrics)

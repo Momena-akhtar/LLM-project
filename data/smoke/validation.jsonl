@@ -1,0 +1,8 @@
+{"language":"eng","messages":[{"role":"user","content":"How many days are there in three weeks?"},{"role":"assistant","content":"There are 21 days in three weeks."}]}
+{"language":"urd","messages":[{"role":"user","content":"تین ہفتوں میں کتنے دن ہوتے ہیں؟"},{"role":"assistant","content":"تین ہفتوں میں اکیس دن ہوتے ہیں۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Translate into Urdu: These shoes are too small for me."},{"role":"assistant","content":"یہ جوتے میرے لیے بہت چھوٹے ہیں۔"}]}
+{"language":"urd","messages":[{"role":"user","content":"انگریزی میں ترجمہ کریں: یہ جوتے میرے لیے بہت چھوٹے ہیں۔"},{"role":"assistant","content":"These shoes are too small for me."}]}
+{"language":"eng","messages":[{"role":"user","content":"Summarize in a few words: Bilal left early because he wanted to reach the station before noon."},{"role":"assistant","content":"Bilal left early to reach the station before noon."}]}
+{"language":"urd","messages":[{"role":"user","content":"مختصر خلاصہ لکھیں: بلال جلدی روانہ ہوا کیونکہ وہ دوپہر سے پہلے اسٹیشن پہنچنا چاہتا تھا۔"},{"role":"assistant","content":"بلال دوپہر سے پہلے اسٹیشن پہنچنے کے لیے جلدی نکلا۔"}]}
+{"language":"eng","messages":[{"role":"user","content":"Suggest a short title for a story about two friends who find a lost kitten."},{"role":"assistant","content":"The Kitten We Found"}]}
+{"language":"urd","messages":[{"role":"user","content":"دو دوستوں کے بارے میں کہانی کا مختصر عنوان تجویز کریں جنہیں بلی کا ایک گم شدہ بچہ ملتا ہے۔"},{"role":"assistant","content":"دو دوست اور گم شدہ بلونگڑا"}]}
