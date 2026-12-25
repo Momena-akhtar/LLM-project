@@ -6,7 +6,7 @@ import torch
 from peft import LoraConfig, get_peft_model
 from transformers import AutoTokenizer, DataCollatorForSeq2Seq, Trainer, TrainingArguments, set_seed
 
-from .models import BASE, BASE_REVISION, CONVERTED, CPT, load
+from .models import BASE, BASE_REVISION, CONVERTED, load
 
 
 def examples(path, tok, control):
@@ -27,12 +27,14 @@ def examples(path, tok, control):
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("arm", choices=["direct", "converted", "cpt"])
-    p.add_argument("--cpt", default=CPT)
+    p.add_argument("--cpt", help="CPT adapter directory; required for the cpt arm")
     p.add_argument("--data", type=Path, default=Path("data/sft"))
     p.add_argument("--out", required=True)
     p.add_argument("--smoke", action="store_true",
                    help="Run two optimizer steps and validate each step using the selected tokenizer.")
     args = p.parse_args()
+    if args.arm == "cpt" and not args.cpt:
+        p.error("Pass --cpt with the CPT adapter to fine-tune.")
     set_seed(2026)
     source = BASE if args.arm == "direct" else CONVERTED
     model, tok = load(source, args.cpt if args.arm == "cpt" else None, train=True)

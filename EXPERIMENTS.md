@@ -7,7 +7,7 @@ hand-authored trial data contains 32 training examples and eight validation exam
 English and Urdu versions of each task stay together in one split.
 
 ```sh
-python -m urdu_llm.sft.train cpt --smoke --data data/smoke --out outputs/smoke-cpt
+python -m urdu_llm.sft.train cpt --smoke --data data/smoke --cpt urdu-llm-cpt/outputs/cpt-qwen-urdu-bpe --out outputs/smoke-cpt
 python -m urdu_llm.demo --adapter outputs/smoke-cpt
 ```
 
@@ -24,7 +24,7 @@ python -m pip install -e ".[training,demo]" "transformers==4.57.6" "peft==0.22.0
 python -m urdu_llm.sft.data
 python -m urdu_llm.sft.train direct --out outputs/direct
 python -m urdu_llm.sft.train converted --out outputs/converted
-python -m urdu_llm.sft.train cpt --out outputs/cpt-sft
+python -m urdu_llm.sft.train cpt --cpt outputs/cpt-0.75 --out outputs/cpt-sft
 ```
 
 Data preparation downloads the English and Urdu human instruction pairs from the [Aya dataset](https://huggingface.co/datasets/CohereLabs/aya_dataset), removes duplicate normalized questions, splits before sampling and records actual counts, revision and hashes in `data/sft/manifest.json`. Pass its revision to reproduce the split. The cap is 2,000 training pairs and 200 validation pairs per language. The SFT run records the counts that fit its context limit. For comparisons across native and converted tokenizers, use the common length-filtered examples.
@@ -40,7 +40,7 @@ python -m urdu_llm.evaluation.respond direct --adapter outputs/direct --out outp
 python -m urdu_llm.evaluation.respond converted --adapter outputs/converted --out outputs/evaluations/converted.jsonl
 python -m urdu_llm.evaluation.respond cpt --adapter outputs/cpt-sft --out outputs/evaluations/cpt.jsonl
 python -m urdu_llm.evaluation.judge outputs/evaluations/cpt.jsonl --revision JUDGE_COMMIT_SHA
-python -m urdu_llm.evaluation.perplexity urdu-llm-cpt/input/val.bin --out outputs/evaluations/next-token.json
+python -m urdu_llm.evaluation.perplexity urdu-llm-cpt/input/val.bin --adapter outputs/cpt-0.75 --out outputs/evaluations/next-token.json
 ```
 
 Run the judge command for each response file with the same immutable judge revision. Each summary includes mean and sample count by prompt language and task. Each score row retains its prompt and response for inspecting omissions, language mismatches and invented details. Inspect low-scoring responses alongside a higher-scoring baseline on the same prompt. Scores are ordinal and the judge shares a model family with the candidates. The 54 original prompts balance QA, summarization and translation across both prompt languages. Translation requires the opposite output language.

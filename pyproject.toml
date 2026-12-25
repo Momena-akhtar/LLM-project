@@ -9,7 +9,7 @@ dependencies = [
     "numpy>=1.26",
     "regex>=2024.0",
     "tokenizers>=0.20",
-    "transformers>=4.45,<6",
+    "transformers>=4.45,<5",
 ]
 
 [project.optional-dependencies]

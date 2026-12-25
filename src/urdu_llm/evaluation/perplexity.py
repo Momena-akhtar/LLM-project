@@ -6,13 +6,13 @@ from pathlib import Path
 
 import torch
 from urdu_llm.cpt.train import TokenWindowDataset
-from urdu_llm.sft.models import CONVERTED, CPT, load
+from urdu_llm.sft.models import CONVERTED, load
 
 
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("validation", type=Path)
-    p.add_argument("--adapter", default=CPT)
+    p.add_argument("--adapter", required=True, help="CPT adapter directory")
     p.add_argument("--out", required=True, type=Path)
     args = p.parse_args()
     windows = TokenWindowDataset(args.validation, None, block_size=1024, samples=512,

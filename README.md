@@ -48,10 +48,10 @@ For local training, export the tokenizer and convert Qwen:
 
 ```bash
 uv run python -m urdu_llm.data.tokenizer \
-  --source ../Assignment01/bpe-urdu-tokenizer/data/tokenizer/tokenizer.json \
+  --source urdu-llm-cpt/input/tokenizer.json \
   --output-dir outputs/urdu-bpe-tokenizer
 uv run python -m urdu_llm.cpt.initialize_model \
-  --source-tokenizer ../Assignment01/bpe-urdu-tokenizer/data/tokenizer/tokenizer.json
+  --source-tokenizer urdu-llm-cpt/input/tokenizer.json
 ```
 
 Encode English replay text:
@@ -68,9 +68,9 @@ Run CPT:
 ```bash
 uv run python -m urdu_llm.cpt.train \
   --model outputs/qwen2.5-0.5b-urdu-bpe \
-  --urdu-train ../Assignment01/bpe-urdu-tokenizer/data/tokenized/train.bin \
+  --urdu-train urdu-llm-cpt/input/train.bin \
   --english-train data/tokenized/english_replay.bin \
-  --urdu-validation ../Assignment01/bpe-urdu-tokenizer/data/tokenized/val.bin \
+  --urdu-validation urdu-llm-cpt/input/val.bin \
   --output-dir outputs/cpt-qwen-urdu-bpe \
   --bf16
 ```

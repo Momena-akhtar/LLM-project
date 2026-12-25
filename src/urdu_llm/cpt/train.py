@@ -251,7 +251,7 @@ def main() -> None:
     parser.add_argument(
         "--urdu-train",
         type=Path,
-        default=Path("../Assignment01/bpe-urdu-tokenizer/data/tokenized/train.bin"),
+        default=Path("urdu-llm-cpt/input/train.bin"),
     )
     parser.add_argument(
         "--english-train",
@@ -261,7 +261,7 @@ def main() -> None:
     parser.add_argument(
         "--urdu-validation",
         type=Path,
-        default=Path("../Assignment01/bpe-urdu-tokenizer/data/tokenized/val.bin"),
+        default=Path("urdu-llm-cpt/input/val.bin"),
     )
     parser.add_argument("--output-dir", type=Path, default=Path("outputs/cpt-qwen-urdu-bpe"))
     parser.add_argument("--urdu-fraction", type=float, default=0.75)

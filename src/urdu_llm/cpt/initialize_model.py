@@ -190,7 +190,7 @@ def main() -> None:
     parser.add_argument(
         "--source-tokenizer",
         type=Path,
-        default=Path("../Assignment01/bpe-urdu-tokenizer/data/tokenizer/tokenizer.json"),
+        default=Path("urdu-llm-cpt/input/tokenizer.json"),
     )
     parser.add_argument("--output-dir", type=Path, default=Path("outputs/qwen2.5-0.5b-urdu-bpe"))
     args = parser.parse_args()
