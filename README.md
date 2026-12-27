@@ -204,11 +204,6 @@ uv run python -m urdu_llm.demo --adapter outputs/sft-cpt-0.75               # fi
 uv run python -m urdu_llm.demo --adapter outputs/sft-direct-base --direct   # original-Qwen arm
 ```
 
-## Remaining work
-
-- [ ] Push the final adapter, converted base and tokenizer to the Hugging Face Hub.
-- [ ] Add the Drive, Hub and demo-recording links to this README.
-
 ## Tests
 
 ```bash
