@@ -4,26 +4,17 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
+.ipynb_checkpoints/
 .env
 .env.*
 !.env.example
+hf_cache/
 
-# Local datasets and model artifacts
+# Local datasets and model artifacts (kept on Drive, never committed)
 /urdu-llm-cpt/
+/outputs/
 data/raw/*
 !data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
 data/tokenized/*
 !data/tokenized/.gitkeep
-outputs/*
-!outputs/checkpoints/
-!outputs/logs/
-!outputs/evaluations/
-outputs/checkpoints/*
-!outputs/checkpoints/.gitkeep
-outputs/logs/*
-!outputs/logs/.gitkeep
-outputs/evaluations/*
-!outputs/evaluations/.gitkeep
-hf_cache/
+data/sft/
